@@ -10,6 +10,7 @@
   <img src="https://img.shields.io/badge/Python-Selenium-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Zero-Defect%20Rejections-43B02A?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Jira-Bug%20Tracking-FF0000?style=for-the-badge&logo=jira&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude%20Code-Certified-CC785C?style=for-the-badge" />
 </p>
 
 ---
@@ -20,6 +21,7 @@
 - 🏦 Currently testing **Xoobill** — a fintech billing platform by **Sparrowbyte Fintech Solutions**
 - 🚚 Performed design-to-implementation QA on **Frugal Logistics** and **FleetSetu** SaaS platforms
 - 🐛 Maintained **zero cannot-reproduce defect rejections** across all reported issues
+- 🏥 Built a **multi-source pharma data pipeline** scraping 25,000+ medicines from Apollo Pharmacy & 1mg using Python, Selenium and Claude Code
 - 🤖 Used **Claude AI & ChatGPT** to generate and refine Selenium automation scripts
 - 🗄️ Validated backend data integrity using **SQL queries** against UI outputs
 - 📍 Based in **Gurugram, Haryana, India**
@@ -40,11 +42,29 @@
 
 ---
 
-## 🚀 Key Project
+## 🚀 Key Projects
 
-### Xoobill Web Application — QA Engineering (Manual + Automation)
+### 🏥 Multi-Source Pharma Data Pipeline
+> *Python · Selenium · SQLAlchemy · SQLite · Threading · Claude Code*
 
-> Billing · Quotation · Authentication · Form Workflows · SQL Validation
+**Built with AI-assisted development using Claude Code (Anthropic)**
+
+- Built an automated multithreaded pipeline extracting medicine **name, composition, price and image** from **Apollo Pharmacy** and **1mg** simultaneously
+- Discovered and scraped **25,000+ medicine URLs** via sitemap parsing — no search-based scraping required
+- Implemented **adapter pattern** — adding a new pharmacy source requires creating one file and one line in `main.py`
+- **2 parallel Chrome workers** per source using `ThreadPoolExecutor` — ~2 medicines/second throughput
+- **Auto-resume** — tracks progress in `scraped_urls.txt`, resumes from exact stopping point with zero re-scraping
+- **Auto-restart** — detects Chrome crashes and relaunches browser automatically without manual intervention
+- **6-layer composition extraction** — CSS class patterns, label+sibling XPath, JS nextSibling, table scanning, full body text scan, URL slug fallback
+- **Image validation** — rejects placeholders and category-level images by content-type and file size checks
+- Batch inserts every 30 records with conflict-safe upsert and `UniqueConstraint` duplicate prevention
+
+🔗 [View Repository](https://github.com/dhruvattrey/Multi-source-pharma-data-pipeline)
+
+---
+
+### 🧪 Xoobill Web Application — QA Engineering (Manual + Automation)
+> *Billing · Quotation · Authentication · Form Workflows · SQL Validation*
 
 - Identified and reported **13+ functional defects** across billing, quotation, authentication, and form workflows using Jira backlog tracking
 - Discovered critical issues including:
@@ -52,9 +72,9 @@
   - ❌ Incorrect GST and subtotal calculations impacting invoice accuracy
   - ❌ Broken redirects and session handling errors
   - ❌ Logical flaws — Paid status shown without a payment method
+- Built **Selenium UI automation suite** covering **130+ element validations** across 10 modules — login, dashboard, navigation, all key forms
 - Designed test cases for **boundary conditions and edge scenarios** improving defect detection coverage
 - Used **SQL queries** to validate backend data integrity against UI outputs
-- Leveraged **Claude AI and ChatGPT** to generate and refine Selenium scripts
 - Maintained **zero defect rejection rate** through precise documentation and reproducibility
 
 ---
@@ -67,14 +87,21 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![PyTest](https://img.shields.io/badge/PyTest-0A9EDC?style=flat&logo=pytest&logoColor=white)
 
+### Data Engineering
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![Threading](https://img.shields.io/badge/Multithreading-FF6C37?style=flat)
+![Web Scraping](https://img.shields.io/badge/Web%20Scraping-4CAF50?style=flat)
+
 ### Tools & Tracking
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Chrome DevTools](https://img.shields.io/badge/Chrome%20DevTools-4285F4?style=flat&logo=googlechrome&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 
-### AI-Assisted Testing
-![Claude AI](https://img.shields.io/badge/Claude%20AI-CC785C?style=flat)
+### AI-Assisted Development
+![Claude AI](https://img.shields.io/badge/Claude%20Code-CC785C?style=flat)
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=flat&logo=openai&logoColor=white)
 
 ### Design QA
@@ -102,6 +129,7 @@
 
 | Certification | Issuer |
 |---|---|
+| **Claude Code in Action** | Anthropic |
 | Oracle Cloud Visual Builder Studio 2023 — Application Certified Associate | Oracle |
 | SQL and Relational Databases 101 | IBM / Cognitive Class |
 | Introduction to Generative AI | Google Cloud |
@@ -112,10 +140,10 @@
 
 | Project | Description | Tech |
 |---|---|---|
-| 🧪 [xoobill-qa-suite](https://github.com/dhruvattrey/xoobill-qa-suite) | 13+ defect reports + test cases for Xoobill billing platform | Python, Selenium, Jira |
+| 🏥 [Multi-source-pharma-data-pipeline](https://github.com/dhruvattrey/Multi-source-pharma-data-pipeline) | Multithreaded pipeline scraping 25,000+ medicines from Apollo & 1mg | Python, Selenium, SQLite |
+| 🧪 [xoobill-qa-suite](https://github.com/dhruvattrey/xoobill-qa-suite) | 13+ defect reports + 130+ element UI automation for Xoobill | Python, Selenium, Jira |
 | 📋 [manual-testing-portfolio](https://github.com/dhruvattrey/manual-testing-portfolio) | Test cases, bug reports for Frugal Logistics & FleetSetu | Markdown |
 | 🐛 [bug-report-templates](https://github.com/dhruvattrey/bug-report-templates) | Professional Jira-style bug report templates | Markdown |
-| 🔌 [selenium-scripts](https://github.com/dhruvattrey/selenium-scripts) | AI-assisted Selenium automation scripts | Python, Selenium |
 
 ---
 
@@ -123,7 +151,7 @@
 
 <p align="left">
   <a href="https://linkedin.com/in/dhruv-attrey"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:your-email@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="mailto:dhruvattrey99999@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://github.com/dhruvattrey"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
 
