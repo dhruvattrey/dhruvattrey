@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm DHRUV ATTRAY 👋</h1>
+<h1 align="center">Hi, I'm DHRUV ATTREY 👋</h1>
 
 <p align="center">
   <b>QA Engineer · Fintech & Logistics SaaS · Manual + Automation Testing</b><br/>
