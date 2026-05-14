@@ -31,7 +31,7 @@
 ## 💼 Professional Experience
 
 ### 🏢 QA Testing Engineer — Intern | Sparrowbyte Fintech Solutions
-> *Feb 2026 – Present · Manual + Automation · Jira · SQL · Selenium*
+> *Feb 2026 – May 2026 · Manual + Automation · Jira · SQL · Selenium*
 
 - Performed **UI validation and design quality checks** on the Xoobill billing platform — verified layout consistency, element alignment, typography, and colour rendering across browsers
 - Executed **design-to-implementation QA** on Frugal Logistics and FleetSetu SaaS; documented visual discrepancies between design specs and live builds with annotated screenshots
