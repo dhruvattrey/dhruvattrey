@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm DHRUV ATTREY 👋</h1>
 
 <p align="center">
-  <b>QA Engineer · Fintech & Logistics SaaS · Manual + Automation Testing</b><br/>
+  <b>QA Intern · Travel & Hospitality Tech · Aspiring Automation Tester</b><br/>
   <i>"I break things professionally so users don't have to."</i>
 </p>
 
@@ -17,12 +17,12 @@
 
 ## 🧪 About Me
 
-- 🔍 QA Engineer with hands-on experience in **manual & automation testing** on real SaaS products
-- 🏦 Currently testing **Xoobill** — a fintech billing platform by **Sparrowbyte Fintech Solutions**
-- 🚚 Performed design-to-implementation QA on **Frugal Logistics** and **FleetSetu** SaaS platforms
+- 🌱 A **passionate QA Intern** giving my best every day to learn, grow, and move from manual testing into **automation testing**
+- 🏨 Currently a **QA Intern at FabHotels**, testing the **FabHotels Web App**, **Neev App** (Android/Mobile), and **TravelPlus** — booking flows, connectivity handling, and core user journeys
+- 🎭 Actively **learning Playwright with Python**, transitioning from Selenium, on my journey to becoming a full-fledged **Automation Tester**
 - 🐛 Maintained **zero cannot-reproduce defect rejections** across all reported issues
 - 🏥 Built a **multi-source pharma data pipeline** scraping 25,000+ medicines from Apollo Pharmacy & 1mg using Python, Selenium and Claude Code
-- 🤖 Used **Claude AI & ChatGPT** to generate and refine Selenium automation scripts
+- 🤖 Used **Claude AI & ChatGPT** to generate and refine automation scripts
 - 🗄️ Validated backend data integrity using **SQL queries** against UI outputs
 - 📍 Based in **Gurugram, Haryana, India**
 
@@ -30,15 +30,13 @@
 
 ## 💼 Professional Experience
 
-### 🏢 QA Testing Engineer — Intern | Sparrowbyte Fintech Solutions
-> *Feb 2026 – May 2026 · Manual + Automation · Jira · SQL · Selenium*
-
-- Performed **UI validation and design quality checks** on the Xoobill billing platform — verified layout consistency, element alignment, typography, and colour rendering across browsers
-- Executed **design-to-implementation QA** on Frugal Logistics and FleetSetu SaaS; documented visual discrepancies between design specs and live builds with annotated screenshots
+### 🏨 QA Engineer — Intern | FabHotels
+> *2026 – Present · Manual + Automation · Jira · Web · Android · Selenium · Playwright (Learning)*
+- Testing across the **FabHotels Web App**, **Neev App** (Android), and **TravelPlus** — covering booking, navigation, and network-dependent user flows
+- Identified and reported a **connectivity recovery defect** (Jira ticket **TP-27026**) on the Neev app — the app failed to auto-recover after a network drop (e.g., inside an elevator), requiring manual intervention to restore functionality
 - Designed **structured test case suites** covering user workflows, edge scenarios, and boundary inputs — reusable across release cycles, reducing planning overhead
-- Logged every defect in **Jira** with severity classification, reproduction steps, and visual evidence — maintained **zero cannot-reproduce rejections** across all reported issues
-- Partnered with developers and designers during **regression cycles** to verify fixes met original design intent without introducing new visual regressions
-- Built a **living QA documentation library** — sole quality reference for the team, ensuring full traceability from execution through sign-off
+- Logged defects in **Jira** with severity classification, reproduction steps, and evidence — maintained **zero cannot-reproduce rejections** across all reported issues
+- Actively **learning Playwright with Python**, transitioning from Selenium, while building a **Playwright + Python automation framework** combining UI and API testing with CI/CD integration via GitHub Actions
 
 ---
 
@@ -46,7 +44,6 @@
 
 ### 🏥 Multi-Source Pharma Data Pipeline
 > *Python · Selenium · SQLAlchemy · SQLite · Threading · Claude Code*
-
 **Built with AI-assisted development using Claude Code (Anthropic)**
 
 - Built an automated multithreaded pipeline extracting medicine **name, composition, price and image** from **Apollo Pharmacy** and **1mg** simultaneously
@@ -63,19 +60,10 @@
 
 ---
 
-### 🧪 Xoobill Web Application — QA Engineering (Manual + Automation)
-> *Billing · Quotation · Authentication · Form Workflows · SQL Validation*
-
-- Identified and reported **13+ functional defects** across billing, quotation, authentication, and form workflows using Jira backlog tracking
-- Discovered critical issues including:
-  - ❌ Invalid input acceptance in customer, vendor, and item forms
-  - ❌ Incorrect GST and subtotal calculations impacting invoice accuracy
-  - ❌ Broken redirects and session handling errors
-  - ❌ Logical flaws — Paid status shown without a payment method
-- Built **Selenium UI automation suite** covering **130+ element validations** across 10 modules — login, dashboard, navigation, all key forms
-- Designed test cases for **boundary conditions and edge scenarios** improving defect detection coverage
-- Used **SQL queries** to validate backend data integrity against UI outputs
-- Maintained **zero defect rejection rate** through precise documentation and reproducibility
+### 🧪 Dream Portal — Test Automation Framework
+> *Java · Selenium · TestNG · Allure*
+- Built a complete UI test automation framework from scratch, using **TestNG** for test orchestration and **Allure** for reporting
+- Designed reusable page objects and structured test suites for maintainability
 
 ---
 
@@ -84,6 +72,7 @@
 ### Testing
 ![Manual Testing](https://img.shields.io/badge/Manual%20Testing-555?style=flat)
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat&logo=selenium&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![PyTest](https://img.shields.io/badge/PyTest-0A9EDC?style=flat&logo=pytest&logoColor=white)
 
@@ -97,16 +86,13 @@
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![Chrome DevTools](https://img.shields.io/badge/Chrome%20DevTools-4285F4?style=flat&logo=googlechrome&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 
 ### AI-Assisted Development
 ![Claude AI](https://img.shields.io/badge/Claude%20Code-CC785C?style=flat)
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=flat&logo=openai&logoColor=white)
-
-### Design QA
-![UI Validation](https://img.shields.io/badge/UI%20Validation-FF6C37?style=flat)
-![Cross Browser](https://img.shields.io/badge/Cross--browser%20Testing-4285F4?style=flat&logo=googlechrome&logoColor=white)
 
 ---
 
@@ -141,8 +127,7 @@
 | Project | Description | Tech |
 |---|---|---|
 | 🏥 [Multi-source-pharma-data-pipeline](https://github.com/dhruvattrey/Multi-source-pharma-data-pipeline) | Multithreaded pipeline scraping 25,000+ medicines from Apollo & 1mg | Python, Selenium, SQLite |
-| 🧪 [xoobill-qa-suite](https://github.com/dhruvattrey/xoobill-qa-suite) | 13+ defect reports + 130+ element UI automation for Xoobill | Python, Selenium, Jira |
-| 📋 [manual-testing-portfolio](https://github.com/dhruvattrey/manual-testing-portfolio) | Test cases, bug reports for Frugal Logistics & FleetSetu | Markdown |
+| 📋 [manual-testing-portfolio](https://github.com/dhruvattrey/manual-testing-portfolio) | Test cases, bug reports across QA projects | Markdown |
 | 🐛 [bug-report-templates](https://github.com/dhruvattrey/bug-report-templates) | Professional Jira-style bug report templates | Markdown |
 
 ---
